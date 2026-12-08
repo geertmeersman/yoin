@@ -1,5 +1,20 @@
 # Changelog
 
+## [v0.3.2](https://github.com/geertmeersman/yoin/tree/v0.3.2) (2026-12-08)
+
+[Full Changelog](https://github.com/geertmeersman/yoin/compare/v0.3.1...v0.3.2)
+
+**Merged pull requests:**
+
+- fix: replace deprecated UNDEFINED with Undefined from homeassistant.helpers.typing [\#160](https://github.com/geertmeersman/yoin/pull/160) ([geertmeersman](https://github.com/geertmeersman))
+- ci: combine PR workflows into single pr.yml [\#159](https://github.com/geertmeersman/yoin/pull/159) ([geertmeersman](https://github.com/geertmeersman))
+- chore: remove redundant DISCORD\_WEBHOOK from step-level env [\#158](https://github.com/geertmeersman/yoin/pull/158) ([geertmeersman](https://github.com/geertmeersman))
+- fix: use env var for Discord webhook conditional [\#157](https://github.com/geertmeersman/yoin/pull/157) ([geertmeersman](https://github.com/geertmeersman))
+- chore: remove Discord references from README [\#156](https://github.com/geertmeersman/yoin/pull/156) ([geertmeersman](https://github.com/geertmeersman))
+- chore: skip Discord notification if webhook secret is not set [\#155](https://github.com/geertmeersman/yoin/pull/155) ([geertmeersman](https://github.com/geertmeersman))
+- fix: add maintainer badges and full changelog link to release template [\#154](https://github.com/geertmeersman/yoin/pull/154) ([geertmeersman](https://github.com/geertmeersman))
+- fix: get version from draft release instead of semver-action [\#153](https://github.com/geertmeersman/yoin/pull/153) ([geertmeersman](https://github.com/geertmeersman))
+
 ## [v0.3.1](https://github.com/geertmeersman/yoin/tree/v0.3.1) (2026-10-23)
 
 [Full Changelog](https://github.com/geertmeersman/yoin/compare/v0.3.0...v0.3.1)
