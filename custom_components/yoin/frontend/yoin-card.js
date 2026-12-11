@@ -81,10 +81,12 @@ function _t(hass, key) {
 const STYLES = `
   :host {
     display: block;
+    width: 100%;
   }
   ha-card {
     display: flex;
     flex-direction: column;
+    width: 100%;
     background: var(--card-background-color);
     color: var(--primary-text-color);
     font-family: var(--paper-font-body1_-_font-family);
@@ -401,6 +403,8 @@ class YoinChipCard extends HTMLElement {
     const dataColor = this._barColor(dataPct, periodPct);
     const periodColor = 'var(--primary-color)';
 
+    this.style.display = 'block';
+    this.style.width = '100%';
     this.innerHTML = `
       <ha-card style="cursor:pointer;">
         <style>
@@ -412,6 +416,8 @@ class YoinChipCard extends HTMLElement {
             display: flex;
             align-items: center;
             gap: 10px;
+            width: 100%;
+            box-sizing: border-box;
           }
           .logo { height: 28px; object-fit: contain; border-radius: 4px; flex-shrink: 0; }
           .info { flex: 1; min-width: 0; }
