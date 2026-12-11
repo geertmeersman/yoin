@@ -1,4 +1,4 @@
-<img src="https://github.com/geertmeersman/yoin/raw/main/images/brand/logo.png"
+<img src="https://github.com/geertmeersman/yoin/raw/main/custom_components/yoin/brand/logo.png"
      alt="Yoin"
      align="right"
      style="width: 120px;margin-right: 10px;" />
@@ -316,7 +316,7 @@ cards:
     style: |
       ha-card {
         background: {% if(states.sensor.yoin_<mobile_number>_data.state|int > 90) %}red{% elif(states.sensor.yoin_<mobile_number>_data.state|int > 80) %}orange{% else %}green{%- endif %};
-        background-image: url(https://github.com/geertmeersman/yoin/raw/main/images/brand/logo_text.png);
+        background-image: url(https://github.com/geertmeersman/yoin/raw/main/custom_components/yoin/brand/logo_text.png);
         background-size: cover;
         background-position: center;
         font-weight: bold;
