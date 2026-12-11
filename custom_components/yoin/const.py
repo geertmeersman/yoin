@@ -26,6 +26,12 @@ DATETIME_FORMAT = "%Y-%m-%dT%H:%M:%S%z"
 COORDINATOR_MIN_UPDATE_INTERVAL = 2  # hours
 WEBSITE = "https://my.yoin.be/"
 
+CARD_FILENAME = "yoin-card.js"
+CARD_URL = "/yoin/yoin-card.js"
+ICON_FILENAME = "icon.png"
+ICON_URL = "/yoin/icon.png"
+CARD_REGISTERED = "card_registered"
+
 manifestfile = Path(__file__).parent / "manifest.json"
 with open(manifestfile) as json_file:
     manifest_data = json.load(json_file)
