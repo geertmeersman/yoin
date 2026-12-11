@@ -172,11 +172,27 @@ function pctRow(sub, pct) {
 // Yoin Card
 // -------------------------------------------------------
 class YoinCard extends HTMLElement {
-  set hass(hass) { this._hass = hass; this._render(); }
+  set hass(hass) {
+    const old = this._hass;
+    this._hass = hass;
+    if (!old || this._hasChanged(old, hass)) this._render();
+  }
 
   setConfig(config) {
     if (!config.msisdn) throw new Error('msisdn is required');
     this._config = config;
+    this._render();
+  }
+
+  _watchedEntities() {
+    const m = this._config?.msisdn;
+    if (!m) return [];
+    return ['data', 'voice_sms', 'remaining_days', 'sim_info', 'abonnement_type']
+      .map(k => `sensor.yoin_${m}_${k}`);
+  }
+
+  _hasChanged(old, hass) {
+    return this._watchedEntities().some(id => old.states[id] !== hass.states[id]);
   }
 
   _s(key) {
@@ -346,11 +362,24 @@ customElements.define('yoin-card-editor', YoinCardEditor);
 // Yoin Chip Card
 // -------------------------------------------------------
 class YoinChipCard extends HTMLElement {
-  set hass(hass) { this._hass = hass; this._render(); }
+  set hass(hass) {
+    const old = this._hass;
+    this._hass = hass;
+    if (!old || this._hasChanged(old, hass)) this._render();
+  }
 
   setConfig(config) {
     if (!config.msisdn) throw new Error('msisdn is required');
     this._config = config;
+    this._render();
+  }
+
+  _hasChanged(old, hass) {
+    const m = this._config?.msisdn;
+    if (!m) return false;
+    return ['data', 'remaining_days'].some(k =>
+      old.states[`sensor.yoin_${m}_${k}`] !== hass.states[`sensor.yoin_${m}_${k}`]
+    );
   }
 
   _s(key) {
