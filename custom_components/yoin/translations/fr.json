@@ -1,22 +1,4 @@
 {
-  "card": {
-    "active": "Actif",
-    "calling": "Appels",
-    "contract_start": "D\u00e9but du contrat",
-    "data": "Donn\u00e9es",
-    "gb_remaining_of": "Go restants sur",
-    "inactive": "Inactif",
-    "min_remaining": "min restantes",
-    "msisdn_label": "Ligne mobile (msisdn)",
-    "name_label": "Nom (optionnel)",
-    "name_placeholder": "ex. Mon Yoin",
-    "navigate_label": "Naviguer vers (tap)",
-    "per_month": "/mois",
-    "remaining_days": "Jours restants",
-    "started": "D\u00e9marr\u00e9",
-    "subscription": "Abonnement",
-    "unlimited": "Illimit\u00e9"
-  },
   "config": {
     "abort": {
       "already_configured": "Le compte est d\u00e9j\u00e0 configur\u00e9"
