@@ -83,7 +83,8 @@ const STYLES = `
     display: block;
   }
   ha-card {
-    display: block;
+    display: flex;
+    flex-direction: column;
     background: var(--card-background-color);
     color: var(--primary-text-color);
     font-family: var(--paper-font-body1_-_font-family);
