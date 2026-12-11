@@ -191,6 +191,7 @@ class YoinCard extends HTMLElement {
   _render() {
     if (!this._hass || !this._config) return;
     const t = k => _t(this._hass, k);
+    this.style.display = 'block';
 
     const name = this._config.name || `+${this._config.msisdn}`;
 
