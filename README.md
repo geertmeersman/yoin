@@ -1,78 +1,54 @@
 <img src="https://github.com/geertmeersman/yoin/raw/main/custom_components/yoin/brand/logo.png"
      alt="Yoin"
      align="right"
-     style="width: 120px;margin-right: 10px;" />
-
+     style="width: 120px; margin-right: 10px;" />
 # Yoin for Home Assistant
 
-A Home Assistant integration allowing to monitor your [Yoin](https://my.yoin.be) usage
+A Home Assistant integration to monitor your [Yoin](https://my.yoin.be) usage.
 
-```text
-In order to avoid IP blacklisting / DDOS identification, the update interval is set to a minimum of 2 hours (you can increase it in the configuration).
-When Home Assistant restarts, it will fetch the data from the local storage and it will update the sensors after the configured interval.
-When adding a hub of the integration, it might take 1 minute to complete the addition, due to a 5 seconds interval set between each API call to Yoin.
-```
+> To avoid IP blacklisting, the update interval is set to a minimum of 2 hours (configurable). On restart, Home Assistant loads data from local storage and refreshes after the configured interval.
 
-### Features
+## Features
 
 - 📱 Mobile data sensors
-- 📞 Voice & sms sensors
-- 👱 User account information
+- 📞 Voice & SMS sensors
+- 👤 User account information
 
 ---
 
-<!-- [START BADGES] -->
-<!-- Please keep comment here to allow auto update -->
-
-[![maintainer](https://img.shields.io/badge/maintainer-Geert%20Meersman-green?style=for-the-badge&logo=github)](https://github.com/geertmeersman)
-[![buyme_coffee](https://img.shields.io/badge/Buy%20me%20an%20Omer-donate-yellow?style=for-the-badge&logo=buymeacoffee)](https://www.buymeacoffee.com/geertmeersman)
-
+[![Maintainer](https://img.shields.io/badge/maintainer-Geert%20Meersman-green?style=for-the-badge&logo=github)](https://github.com/geertmeersman)
+[![Buy me an Omer](https://img.shields.io/badge/Buy%20me%20an%20Omer-donate-yellow?style=for-the-badge&logo=buymeacoffee)](https://www.buymeacoffee.com/geertmeersman)
 
 [![MIT License](https://img.shields.io/github/license/geertmeersman/yoin?style=flat-square)](https://github.com/geertmeersman/yoin/blob/master/LICENSE)
-[![hacs_badge](https://img.shields.io/badge/HACS-Default-41BDF5.svg?style=flat-square)](https://github.com/hacs/integration)
+[![HACS Default](https://img.shields.io/badge/HACS-Default-41BDF5.svg?style=flat-square)](https://github.com/hacs/integration)
 
-[![Open your Home Assistant instance and open the repository inside the Home Assistant Community Store.](https://my.home-assistant.io/badges/hacs_repository.svg?style=flat-square)](https://my.home-assistant.io/redirect/hacs_repository/?owner=geertmeersman&repository=yoin&category=integration)
+[![Open in HACS](https://my.home-assistant.io/badges/hacs_repository.svg?style=flat-square)](https://my.home-assistant.io/redirect/hacs_repository/?owner=geertmeersman&repository=yoin&category=integration)
 
-[![GitHub issues](https://img.shields.io/github/issues/geertmeersman/yoin)](https://github.com/geertmeersman/yoin/issues)
-[![Average time to resolve an issue](http://isitmaintained.com/badge/resolution/geertmeersman/yoin.svg)](http://isitmaintained.com/project/geertmeersman/yoin)
-[![Percentage of issues still open](http://isitmaintained.com/badge/open/geertmeersman/yoin.svg)](http://isitmaintained.com/project/geertmeersman/yoin)
+[![GitHub Issues](https://img.shields.io/github/issues/geertmeersman/yoin)](https://github.com/geertmeersman/yoin/issues)
+[![Resolve Time](http://isitmaintained.com/badge/resolution/geertmeersman/yoin.svg)](http://isitmaintained.com/project/geertmeersman/yoin)
+[![Open Issues](http://isitmaintained.com/badge/open/geertmeersman/yoin.svg)](http://isitmaintained.com/project/geertmeersman/yoin)
 [![PRs Welcome](https://img.shields.io/badge/PRs-Welcome-brightgreen.svg)](https://github.com/geertmeersman/yoin/pulls)
 
-[![Hacs and Hassfest validation](https://github.com/geertmeersman/yoin/actions/workflows/validate.yml/badge.svg)](https://github.com/geertmeersman/yoin/actions/workflows/validate.yml)
+[![Validation Status](https://github.com/geertmeersman/yoin/actions/workflows/validate.yml/badge.svg)](https://github.com/geertmeersman/yoin/actions/workflows/validate.yml)
 [![Python](https://img.shields.io/badge/Python-FFD43B?logo=python)](https://github.com/geertmeersman/yoin/search?l=python)
-
-[![manifest version](https://img.shields.io/github/manifest-json/v/geertmeersman/yoin/master?filename=custom_components%2Fyoin%2Fmanifest.json)](https://github.com/geertmeersman/yoin)
-[![github release](https://img.shields.io/github/v/release/geertmeersman/yoin?logo=github)](https://github.com/geertmeersman/yoin/releases)
-[![github release date](https://img.shields.io/github/release-date/geertmeersman/yoin)](https://github.com/geertmeersman/yoin/releases)
+[![Latest Release](https://img.shields.io/github/v/release/geertmeersman/yoin?logo=github)](https://github.com/geertmeersman/yoin/releases)
 [![Downloads (latest release)](https://img.shields.io/github/downloads/geertmeersman/yoin/latest/total)](https://github.com/geertmeersman/yoin/releases/latest)
-[![github last-commit](https://img.shields.io/github/last-commit/geertmeersman/yoin)](https://github.com/geertmeersman/yoin/commits)
-[![github contributors](https://img.shields.io/github/contributors/geertmeersman/yoin)](https://github.com/geertmeersman/yoin/graphs/contributors)
-[![github commit activity](https://img.shields.io/github/commit-activity/y/geertmeersman/yoin?logo=github)](https://github.com/geertmeersman/yoin/commits/main)
+[![Last Commit](https://img.shields.io/github/last-commit/geertmeersman/yoin)](https://github.com/geertmeersman/yoin/commits)
 
-<!-- [END BADGES] -->
-
-## Table of Contents
+## Table of contents
 
 - [Yoin for Home Assistant](#yoin-for-home-assistant)
   - [Features](#features)
-  - [Table of Contents](#table-of-contents)
+  - [Table of contents](#table-of-contents)
   - [Installation](#installation)
     - [Using the Home Assistant Marketplace (recommended)](#using-the-home-assistant-marketplace-recommended)
     - [Manual](#manual)
-  - [Contributions are welcome](#contributions-are-welcome)
+  - [Contributions](#contributions)
   - [Troubleshooting](#troubleshooting)
-    - [Enable debug logging](#enable-debug-logging)
-    - [Disable debug logging and download logs](#disable-debug-logging-and-download-logs)
   - [Lovelace examples](#lovelace-examples)
-    - [Voice, Sms \& Data overview](#voice-sms--data-overview)
-    - [Subscription details + gauge](#subscription-details--gauge)
   - [Screenshots](#screenshots)
-    - [Msisdn info](#msisdn-info)
-    - [Useraccount](#useraccount)
-    - [Youcoins](#youcoins)
-    - [Invoices](#invoices)
-    - [Config flow](#config-flow)
   - [Code origin](#code-origin)
+  - [License](#license)
 
 ## Installation
 
@@ -86,40 +62,28 @@ When adding a hub of the integration, it might take 1 minute to complete the add
 
 1. Simply search for `Yoin` in the Home Assistant Marketplace and install it easily.
 2. Restart Home Assistant
-3. Add the 'Yoin' integration via HA Settings > 'Devices and Services' > 'Integrations'
-4. Provide your Yoin username and password
+3. Go to **Settings > Devices & Services > Integrations** and add `Yoin`.
+4. Enter your Yoin username and password.
 
-### Manual
+### Manual Installation
 
-1. Copy the `custom_components/yoin` directory of this repository as `config/custom_components/yoin` in your Home Assistant installation.
-2. Restart Home Assistant
-3. Add the 'Yoin' integration via HA Settings > 'Devices and Services' > 'Integrations'
-4. Provide your Yoin username and password
+1. Copy the `custom_components/yoin` directory to `config/custom_components/yoin` in your Home Assistant setup.
+2. Restart Home Assistant.
+3. Follow steps 3 and 4 from the Marketplace installation.
 
-This integration will set up the following platforms.
+---
 
-| Platform | Description                                |
-| -------- | ------------------------------------------ |
-| `yoin`   | Home Assistant component for Yoin services |
+## Contributions
 
-## Contributions are welcome
+Contributions are welcome! Please read the [Contribution Guidelines](CONTRIBUTING.md) before submitting a PR.
 
-If you want to contribute to this please read the [Contribution guidelines](CONTRIBUTING.md)
+---
 
 ## Troubleshooting
 
+→ Full troubleshooting guide: [docs/troubleshooting.md](docs/troubleshooting.md)
 
-### Enable debug logging
-
-To enable debug logging, go to Settings -> Devices & Services and then click the triple dots for the Yoin integration and click Enable Debug Logging.
-
-![enable-debug-logging](https://raw.githubusercontent.com/geertmeersman/yoin/main/images/screenshots/enable-debug-logging.gif)
-
-### Disable debug logging and download logs
-
-Once you enable debug logging, you ideally need to make the error happen. Run your automation, change up your device or whatever was giving you an error and then come back and disable Debug Logging. Disabling debug logging is the same as enabling, but now you will see Disable Debug Logging. After you disable debug logging, it will automatically prompt you to download your log file. Please provide this logfile.
-
-![disable-debug-logging](https://raw.githubusercontent.com/geertmeersman/yoin/main/images/screenshots/disable-debug-logging.gif)
+---
 
 ## Lovelace examples
 
@@ -379,6 +343,12 @@ cards:
 
 ## Code origin
 
-The code of this Home Assistant integration has been written by analysing the calls done by the Yoin website.
+The code of this integration has been written by analysing the calls done by the Yoin website.
 
-I have no link with Yoin
+🚨 **Disclaimer:** This project is not affiliated with Yoin.
+
+---
+
+## License
+
+[MIT](LICENSE) © [Geert Meersman](https://github.com/geertmeersman)
