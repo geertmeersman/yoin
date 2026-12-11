@@ -1,5 +1,61 @@
 # Changelog
 
+## [v0.4.0](https://github.com/geertmeersman/yoin/tree/v0.4.0) (2026-12-11)
+
+[Full Changelog](https://github.com/geertmeersman/yoin/compare/v0.3.2.beta11...v0.4.0)
+
+**Merged pull requests:**
+
+- feat: add lovelace cards [\#162](https://github.com/geertmeersman/yoin/pull/162) ([geertmeersman](https://github.com/geertmeersman))
+
+## [v0.3.2.beta11](https://github.com/geertmeersman/yoin/tree/v0.3.2.beta11) (2026-12-11)
+
+[Full Changelog](https://github.com/geertmeersman/yoin/compare/v0.3.2.beta10...v0.3.2.beta11)
+
+## [v0.3.2.beta10](https://github.com/geertmeersman/yoin/tree/v0.3.2.beta10) (2026-12-11)
+
+[Full Changelog](https://github.com/geertmeersman/yoin/compare/v0.3.2.beta9...v0.3.2.beta10)
+
+## [v0.3.2.beta9](https://github.com/geertmeersman/yoin/tree/v0.3.2.beta9) (2026-12-11)
+
+[Full Changelog](https://github.com/geertmeersman/yoin/compare/v0.3.2.beta8...v0.3.2.beta9)
+
+## [v0.3.2.beta8](https://github.com/geertmeersman/yoin/tree/v0.3.2.beta8) (2026-12-11)
+
+[Full Changelog](https://github.com/geertmeersman/yoin/compare/v0.3.2.beta7...v0.3.2.beta8)
+
+## [v0.3.2.beta7](https://github.com/geertmeersman/yoin/tree/v0.3.2.beta7) (2026-12-11)
+
+[Full Changelog](https://github.com/geertmeersman/yoin/compare/v0.3.2.beta6...v0.3.2.beta7)
+
+## [v0.3.2.beta6](https://github.com/geertmeersman/yoin/tree/v0.3.2.beta6) (2026-12-11)
+
+[Full Changelog](https://github.com/geertmeersman/yoin/compare/v0.3.2.beta5...v0.3.2.beta6)
+
+## [v0.3.2.beta5](https://github.com/geertmeersman/yoin/tree/v0.3.2.beta5) (2026-12-11)
+
+[Full Changelog](https://github.com/geertmeersman/yoin/compare/v0.3.2.beta4...v0.3.2.beta5)
+
+## [v0.3.2.beta4](https://github.com/geertmeersman/yoin/tree/v0.3.2.beta4) (2026-12-11)
+
+[Full Changelog](https://github.com/geertmeersman/yoin/compare/v0.3.2.beta3...v0.3.2.beta4)
+
+## [v0.3.2.beta3](https://github.com/geertmeersman/yoin/tree/v0.3.2.beta3) (2026-12-11)
+
+[Full Changelog](https://github.com/geertmeersman/yoin/compare/v0.3.2.beta2...v0.3.2.beta3)
+
+## [v0.3.2.beta2](https://github.com/geertmeersman/yoin/tree/v0.3.2.beta2) (2026-12-11)
+
+[Full Changelog](https://github.com/geertmeersman/yoin/compare/v0.3.2.beta1...v0.3.2.beta2)
+
+## [v0.3.2.beta1](https://github.com/geertmeersman/yoin/tree/v0.3.2.beta1) (2026-12-11)
+
+[Full Changelog](https://github.com/geertmeersman/yoin/compare/v0.3.2...v0.3.2.beta1)
+
+**Merged pull requests:**
+
+- fix: set minimum HA version 2026.12.0 in manifest, remove VERSION file [\#161](https://github.com/geertmeersman/yoin/pull/161) ([geertmeersman](https://github.com/geertmeersman))
+
 ## [v0.3.2](https://github.com/geertmeersman/yoin/tree/v0.3.2) (2026-12-08)
 
 [Full Changelog](https://github.com/geertmeersman/yoin/compare/v0.3.1...v0.3.2)
