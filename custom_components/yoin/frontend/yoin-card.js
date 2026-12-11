@@ -79,7 +79,11 @@ function _t(hass, key) {
 }
 
 const STYLES = `
+  :host {
+    display: block;
+  }
   ha-card {
+    display: block;
     background: var(--card-background-color);
     color: var(--primary-text-color);
     font-family: var(--paper-font-body1_-_font-family);
