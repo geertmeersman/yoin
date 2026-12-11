@@ -1,9 +1,11 @@
 {
   "card": {
+    "active": "Ativo",
     "calling": "Chamadas",
     "contract_start": "In\u00edcio do contrato",
     "data": "Dados",
     "gb_remaining_of": "GB restantes de",
+    "inactive": "Inativo",
     "min_remaining": "min restantes",
     "msisdn_label": "Linha m\u00f3vel (msisdn)",
     "name_label": "Nome (opcional)",

@@ -1,9 +1,11 @@
 {
   "card": {
+    "active": "Actif",
     "calling": "Appels",
     "contract_start": "D\u00e9but du contrat",
     "data": "Donn\u00e9es",
     "gb_remaining_of": "Go restants sur",
+    "inactive": "Inactif",
     "min_remaining": "min restantes",
     "msisdn_label": "Ligne mobile (msisdn)",
     "name_label": "Nom (optionnel)",

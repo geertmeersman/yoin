@@ -1,9 +1,11 @@
 {
   "card": {
+    "active": "Actief",
     "calling": "Bellen",
     "contract_start": "Contract start",
     "data": "Data",
     "gb_remaining_of": "GB resterend van",
+    "inactive": "Inactief",
     "min_remaining": "min resterend",
     "msisdn_label": "Mobiele lijn (msisdn)",
     "name_label": "Naam (optioneel)",

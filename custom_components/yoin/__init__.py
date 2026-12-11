@@ -25,6 +25,8 @@ from .const import (
     CARD_URL,
     COORDINATOR_MIN_UPDATE_INTERVAL,
     DOMAIN,
+    ICON_FILENAME,
+    ICON_URL,
     PLATFORMS,
 )
 from .exceptions import BadCredentialsException, YoinException, YoinServiceException
@@ -51,10 +53,13 @@ async def _async_register_card(hass: HomeAssistant) -> None:
         _LOGGER.warning("Lovelace card %s not found", card_path)
         return
 
+    icon_path = Path(__file__).parent / "brand" / ICON_FILENAME
+    static_paths = [StaticPathConfig(CARD_URL, str(card_path), False)]
+    if await hass.async_add_executor_job(icon_path.is_file):
+        static_paths.append(StaticPathConfig(ICON_URL, str(icon_path), True))
+
     try:
-        await hass.http.async_register_static_paths(
-            [StaticPathConfig(CARD_URL, str(card_path), False)]
-        )
+        await hass.http.async_register_static_paths(static_paths)
     except (HomeAssistantError, RuntimeError, ValueError) as err:
         _LOGGER.error("Could not serve Lovelace card: %s", err)
         return

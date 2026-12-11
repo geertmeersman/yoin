@@ -6,6 +6,8 @@ const YOIN_I18N = {
     started: 'Gestart',
     subscription: 'Abonnement',
     contract_start: 'Contract start',
+    active: 'Actief',
+    inactive: 'Inactief',
     unlimited: 'Onbeperkt',
     gb_remaining_of: 'GB resterend van',
     min_remaining: 'min resterend',
@@ -22,6 +24,8 @@ const YOIN_I18N = {
     started: 'Started',
     subscription: 'Subscription',
     contract_start: 'Contract start',
+    active: 'Active',
+    inactive: 'Inactive',
     unlimited: 'Unlimited',
     gb_remaining_of: 'GB remaining of',
     min_remaining: 'min remaining',
@@ -38,6 +42,8 @@ const YOIN_I18N = {
     started: 'Démarré',
     subscription: 'Abonnement',
     contract_start: 'Début du contrat',
+    active: 'Actif',
+    inactive: 'Inactif',
     unlimited: 'Illimité',
     gb_remaining_of: 'Go restants sur',
     min_remaining: 'min restantes',
@@ -54,6 +60,8 @@ const YOIN_I18N = {
     started: 'Iniciado',
     subscription: 'Assinatura',
     contract_start: 'Início do contrato',
+    active: 'Ativo',
+    inactive: 'Inativo',
     unlimited: 'Ilimitado',
     gb_remaining_of: 'GB restantes de',
     min_remaining: 'min restantes',
@@ -209,12 +217,12 @@ class YoinCard extends HTMLElement {
       <ha-card>
         <style>${STYLES}</style>
         <div class="header" data-entity="${this._eid('sim_info')}">
-          <img src="/local/yoin/icon.png" style="height:32px;object-fit:contain;border-radius:4px;" alt="Yoin" />
+          <img src="/yoin/icon.png" style="height:32px;object-fit:contain;border-radius:4px;" alt="Yoin" />
           <div class="header-text">
             <div class="header-name">${name}</div>
             <div class="header-sub">${abonnement}</div>
           </div>
-          <span class="badge ${isActive ? 'badge-active' : 'badge-inactive'}">${simStatus}</span>
+          <span class="badge ${isActive ? 'badge-active' : 'badge-inactive'}">${isActive ? t('active') : t('inactive')}</span>
         </div>
         <div class="grid">
 
@@ -405,7 +413,7 @@ class YoinChipCard extends HTMLElement {
           .label { font-size: 0.68em; color: var(--secondary-text-color); }
           .val { font-size: 0.78em; font-weight: 700; }
         </style>
-        <img class="logo" src="/local/yoin/icon.png" alt="Yoin" />
+        <img class="logo" src="/yoin/icon.png" alt="Yoin" />
         <div class="info">
           ${isUnlimited ? `<div style="font-size:1em;font-weight:700;color:var(--primary-color);">&#x221e; ${t('unlimited')}</div>` : `
           <div class="row">

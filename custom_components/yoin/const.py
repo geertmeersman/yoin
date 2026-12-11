@@ -28,6 +28,8 @@ WEBSITE = "https://my.yoin.be/"
 
 CARD_FILENAME = "yoin-card.js"
 CARD_URL = "/yoin/yoin-card.js"
+ICON_FILENAME = "icon.png"
+ICON_URL = "/yoin/icon.png"
 CARD_REGISTERED = "card_registered"
 
 manifestfile = Path(__file__).parent / "manifest.json"
