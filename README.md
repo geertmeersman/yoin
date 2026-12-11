@@ -13,6 +13,7 @@ A Home Assistant integration to monitor your [Yoin](https://my.yoin.be) usage.
 - 📱 Mobile data sensors
 - 📞 Voice & SMS sensors
 - 👤 User account information
+- 🃏 Built-in Lovelace cards (auto-registered, no manual resource setup needed)
 
 ---
 
@@ -87,7 +88,27 @@ Contributions are welcome! Please read the [Contribution Guidelines](CONTRIBUTIN
 
 ## Lovelace examples
 
-### Voice, Sms & Data overview
+### Yoin Card
+
+![Yoin Card](https://github.com/geertmeersman/yoin/raw/main/images/lovelace/yoin-card.png)
+
+```yaml
+type: custom:yoin-card
+msisdn: '32468123456'
+name: ''
+```
+
+### Yoin Chip Card
+
+![Yoin Chip Card](https://github.com/geertmeersman/yoin/raw/main/images/lovelace/yoin-chip-card.png)
+
+```yaml
+type: custom:yoin-chip-card
+msisdn: '32468123456'
+navigate_to: /config/integrations
+```
+
+### Voice, Sms & Data overview (legacy)
 
 ![Lovelace overview.](https://github.com/geertmeersman/yoin/raw/main/images/screenshots/lovelace_overview.png)
 
