@@ -1,4 +1,20 @@
 {
+  "card": {
+    "calling": "Calling",
+    "contract_start": "Contract start",
+    "data": "Data",
+    "gb_remaining_of": "GB remaining of",
+    "min_remaining": "min remaining",
+    "msisdn_label": "Mobile line (msisdn)",
+    "name_label": "Name (optional)",
+    "name_placeholder": "e.g. My Yoin",
+    "navigate_label": "Navigate to (tap)",
+    "per_month": "/month",
+    "remaining_days": "Remaining days",
+    "started": "Started",
+    "subscription": "Subscription",
+    "unlimited": "Unlimited"
+  },
   "config": {
     "abort": {
       "already_configured": "Account is already configured"

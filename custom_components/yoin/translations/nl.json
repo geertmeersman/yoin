@@ -1,4 +1,20 @@
 {
+  "card": {
+    "calling": "Bellen",
+    "contract_start": "Contract start",
+    "data": "Data",
+    "gb_remaining_of": "GB resterend van",
+    "min_remaining": "min resterend",
+    "msisdn_label": "Mobiele lijn (msisdn)",
+    "name_label": "Naam (optioneel)",
+    "name_placeholder": "bv. Mijn Yoin",
+    "navigate_label": "Navigeer naar (tap)",
+    "per_month": "/maand",
+    "remaining_days": "Resterende dagen",
+    "started": "Gestart",
+    "subscription": "Abonnement",
+    "unlimited": "Onbeperkt"
+  },
   "config": {
     "abort": {
       "already_configured": "Account is al geconfigureerd"

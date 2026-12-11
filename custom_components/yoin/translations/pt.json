@@ -1,4 +1,20 @@
 {
+  "card": {
+    "calling": "Chamadas",
+    "contract_start": "In\u00edcio do contrato",
+    "data": "Dados",
+    "gb_remaining_of": "GB restantes de",
+    "min_remaining": "min restantes",
+    "msisdn_label": "Linha m\u00f3vel (msisdn)",
+    "name_label": "Nome (opcional)",
+    "name_placeholder": "ex. Yoin pessoal",
+    "navigate_label": "Navegar para (tap)",
+    "per_month": "/m\u00eas",
+    "remaining_days": "Dias restantes",
+    "started": "Iniciado",
+    "subscription": "Assinatura",
+    "unlimited": "Ilimitado"
+  },
   "config": {
     "abort": {
       "already_configured": "A conta j\u00e1 est\u00e1 configurada"
