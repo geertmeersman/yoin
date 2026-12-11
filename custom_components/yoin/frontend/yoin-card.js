@@ -514,10 +514,9 @@ class YoinChipCardEditor extends HTMLElement {
 
 customElements.define('yoin-chip-card-editor', YoinChipCardEditor);
 
-window.customCards = window.customCards || [];
 if (!window.customCards.find(c => c.type === 'yoin-card')) {
-  window.customCards.push({ type: 'yoin-card', name: 'Yoin Card', description: 'Toont het verbruik van een Yoin mobiele lijn.' });
+  window.customCards.push({ type: 'yoin-card', name: 'Yoin Card', description: 'Shows usage for a Yoin mobile line.' });
 }
 if (!window.customCards.find(c => c.type === 'yoin-chip-card')) {
-  window.customCards.push({ type: 'yoin-chip-card', name: 'Yoin Chip Card', description: 'Compacte Yoin data chip voor het startscherm.' });
+  window.customCards.push({ type: 'yoin-chip-card', name: 'Yoin Chip Card', description: 'Compact Yoin data chip for the home screen.' });
 }
