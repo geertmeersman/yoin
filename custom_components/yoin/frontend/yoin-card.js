@@ -233,6 +233,7 @@ class YoinCard extends HTMLElement {
     this.innerHTML = `
       <ha-card>
         <style>${STYLES}</style>
+        <div style="display:flex;flex-direction:column;">
         <div class="header" data-entity="${this._eid('sim_info')}">
           <img src="/yoin/icon.png" style="height:32px;object-fit:contain;border-radius:4px;" alt="Yoin" />
           <div class="header-text">
@@ -275,6 +276,7 @@ class YoinCard extends HTMLElement {
             <span class="info-value">${contractStart}</span>
           </div>
 
+        </div>
         </div>
       </ha-card>`;
 
