@@ -100,11 +100,7 @@ name: ''
 
 ## Screenshots
 
-### Config flow
-
-![Config flow](https://github.com/geertmeersman/yoin/raw/main/images/screenshots/config_flow.png)
-
-![Config options](https://github.com/geertmeersman/yoin/raw/main/images/screenshots/config_options.png)
+→ Full screenshots: [docs/lovelace.md](docs/lovelace.md)
 
 ## Code origin
 
