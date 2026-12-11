@@ -79,10 +79,6 @@ function _t(hass, key) {
 }
 
 const STYLES = `
-  :host {
-    display: block;
-    width: 100%;
-  }
   ha-card {
     overflow: hidden;
     border-radius: var(--ha-card-border-radius, 12px);
@@ -233,7 +229,7 @@ class YoinCard extends HTMLElement {
     this.innerHTML = `
       <ha-card>
         <style>${STYLES}</style>
-        <div style="display:flex;flex-direction:column;">
+        <div style="display:flex;flex-direction:column;width:100%;">
         <div class="header" data-entity="${this._eid('sim_info')}">
           <img src="/yoin/icon.png" style="height:32px;object-fit:contain;border-radius:4px;" alt="Yoin" />
           <div class="header-text">
