@@ -194,7 +194,7 @@ class YoinCard extends HTMLElement {
   _render() {
     if (!this._hass || !this._config) return;
     const t = k => _t(this._hass, k);
-    this.style.display = 'block';
+    this.style.cssText = 'display:block !important;width:100% !important;';
 
     const name = this._config.name || `+${this._config.msisdn}`;
 
@@ -403,8 +403,7 @@ class YoinChipCard extends HTMLElement {
     const dataColor = this._barColor(dataPct, periodPct);
     const periodColor = 'var(--primary-color)';
 
-    this.style.display = 'block';
-    this.style.width = '100%';
+    this.style.cssText = 'display:block !important;width:100% !important;';
     this.innerHTML = `
       <ha-card style="cursor:pointer;">
         <style>
